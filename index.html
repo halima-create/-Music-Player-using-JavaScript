@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmony Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="music-player">
+            <!-- Header -->
+            <div class="header">
+                <h1><i class="fas fa-music"></i> Harmony Player</h1>
+                <p>Enjoy your favorite tunes</p>
+            </div>
+
+            <!-- Album Cover -->
+            <div class="album-cover">
+                <img id="album-art" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Album Art">
+                <div class="vinyl-ring"></div>
+            </div>
+
+            <!-- Song Info -->
+            <div class="song-info">
+                <h2 id="song-title">Blinding Lights</h2>
+                <p id="artist-name">The Weeknd</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <span id="current-time">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                    <div class="progress-thumb" id="progress-thumb"></div>
+                </div>
+                <span id="duration">0:00</span>
+            </div>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="shuffle">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn" id="prev">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-pause" id="play-pause">
+                    <i class="fas fa-play" id="play-icon"></i>
+                </button>
+                <button class="control-btn" id="next">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn" id="repeat">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+
+            <!-- Volume Control -->
+            <div class="volume-control">
+                <i class="fas fa-volume-down"></i>
+                <div class="volume-bar">
+                    <div class="volume-level" id="volume-level"></div>
+                    <div class="volume-thumb" id="volume-thumb"></div>
+                </div>
+                <i class="fas fa-volume-up"></i>
+            </div>
+
+            <!-- Playlist -->
+            <div class="playlist">
+                <h3><i class="fas fa-list"></i> Playlist</h3>
+                <div class="playlist-container">
+                    <div class="playlist-item active" data-index="0">
+                        <div class="playlist-info">
+                            <h4>Blinding Lights</h4>
+                            <p>The Weeknd • 3:22</p>
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                    
+                    <div class="playlist-item" data-index="1">
+                        <div class="playlist-info">
+                            <h4>Levitating</h4>
+                            <p>Dua Lipa • 3:24</p>
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                    
+                    <div class="playlist-item" data-index="2">
+                        <div class="playlist-info">
+                            <h4>Stay</h4>
+                            <p>The Kid LAROI, Justin Bieber • 2:21</p>
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                    
+                    <div class="playlist-item" data-index="3">
+                        <div class="playlist-info">
+                            <h4>Good 4 U</h4>
+                            <p>Olivia Rodrigo • 2:58</p>
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                    
+                    <div class="playlist-item" data-index="4">
+                        <div class="playlist-info">
+                            <h4>Heat Waves</h4>
+                            <p>Glass Animals • 3:59</p>
+                        </div>
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Autoplay Toggle -->
+            <div class="autoplay-toggle">
+                <label class="switch">
+                    <input type="checkbox" id="autoplay-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span>Autoplay</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="audio" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
